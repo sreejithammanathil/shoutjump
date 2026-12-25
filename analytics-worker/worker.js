@@ -8,6 +8,16 @@ const EVENTS = new Set([
   "win",
   "share_click",
   "download_click",
+  // Banana Balance: separate counters; never mix these with Santa wins.
+  "banana_game_start",
+  "banana_calibration_done",
+  "banana_touch_mode",
+  "banana_first_stack",
+  "banana_round_complete",
+  "banana_round_end",
+  "banana_recording_ready",
+  "banana_share_intent",
+  "banana_download_click",
 ]);
 const ORIGINS = new Set([
   "https://shoutjump.com",
@@ -65,3 +75,4 @@ export default {
     return new Response(null, { status: 204, headers: cors(origin) });
   },
 };
+
