@@ -8,6 +8,13 @@ const EVENTS = new Set([
   "win",
   "share_click",
   "download_click",
+  // Chicken Escape: independent aggregate counters.
+  "chicken_game_start",
+  "chicken_calibration_done",
+  "chicken_first_jump",
+  "chicken_win",
+  "chicken_share_click",
+  "chicken_download_click",
 ]);
 const ORIGINS = new Set([
   "https://shoutjump.com",
@@ -65,3 +72,4 @@ export default {
     return new Response(null, { status: 204, headers: cors(origin) });
   },
 };
+
