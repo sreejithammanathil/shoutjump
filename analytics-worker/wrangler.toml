@@ -1,0 +1,14 @@
+name = "shoutjump-events"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = false
+
+routes = [
+  { pattern = "shoutjump.com/api/event", zone_name = "shoutjump.com" },
+  { pattern = "www.shoutjump.com/api/event", zone_name = "shoutjump.com" },
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shoutjump-events"
+database_id = "5da4cf51-9f6b-4210-bc3f-1dfb5f945b73"
